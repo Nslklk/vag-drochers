@@ -5,7 +5,7 @@
 **Грати:** https://nslklk.github.io/vag-drochers/
 
 ## Фото
-Машини й диски зроблено з фото Wikimedia Commons. Зміни: вирізано фон, розвернуто, пікселізовано, прибрано номери, написи й логотипи. Похідні зображення з фото CC BY-SA поширюються на умовах тієї самої ліцензії.
+Автори фото з Wikimedia Commons, використаних у грі. Зміни: вирізано фон, розвернуто, пікселізовано, прибрано номери, написи й логотипи. Похідні зображення з фото CC BY-SA поширюються на умовах тієї самої ліцензії.
 
 - Golf IV: [Volkswagen Golf MK IV (6420273309).jpg](https://commons.wikimedia.org/wiki/File:Volkswagen_Golf_MK_IV_%286420273309%29.jpg) — Spanish Coches, CC BY 2.0
 - Polo V: [VW Polo V 1.2 Team Monosilber Seite.JPG](https://commons.wikimedia.org/wiki/File:VW_Polo_V_1.2_Team_Monosilber_Seite.JPG) — Thomas doerfer, CC BY 3.0
@@ -14,7 +14,7 @@
 - Jetta VI: [VW Jetta VI 1.2 TSI Comfortline Platinumgrey Seite.JPG](https://commons.wikimedia.org/wiki/File:VW_Jetta_VI_1.2_TSI_Comfortline_Platinumgrey_Seite.JPG) — Thomas doerfer, CC BY 3.0
 - Octavia A5: [Skoda Octavia r silver 2006.jpg](https://commons.wikimedia.org/wiki/File:Skoda_Octavia_r_silver_2006.jpg) — Stahlkocher, CC BY-SA 3.0
 - 80 B4: [Audi 80 B4 01.jpg](https://commons.wikimedia.org/wiki/File:Audi_80_B4_01.jpg) — Damian-xyz (pl.wikipedia), CC BY-SA 3.0
-- Caddy III: [2013 Volkswagen Caddy Maxi C20 TDi 1.6 Side.jpg](https://commons.wikimedia.org/wiki/File:2013_Volkswagen_Caddy_Maxi_C20_TDi_1.6_Side.jpg) — Vauxford, CC BY-SA 4.0
+- Caddy III Maxi: [2013 Volkswagen Caddy Maxi C20 TDi 1.6 Side.jpg](https://commons.wikimedia.org/wiki/File:2013_Volkswagen_Caddy_Maxi_C20_TDi_1.6_Side.jpg) — Vauxford, CC BY-SA 4.0
 - Golf VII: [Volkswagen Golf VII GTI (side) white.JPG](https://commons.wikimedia.org/wiki/File:Volkswagen_Golf_VII_GTI_%28side%29_white.JPG) — Overlaet, CC BY-SA 3.0
 - Passat B8 Variant: [VW Passat GTE Variant (side).jpg](https://commons.wikimedia.org/wiki/File:VW_Passat_GTE_Variant_%28side%29.jpg) — Fiver, der Hellseher, CC BY-SA 4.0
 - Octavia A7 Combi: [2014 Škoda Octavia 1.6 TDI (2).jpg](https://commons.wikimedia.org/wiki/File:2014_%C5%A0koda_Octavia_1.6_TDI_%282%29.jpg) — Dogs.barking.duster.rolling, CC BY-SA 4.0
