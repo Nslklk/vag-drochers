@@ -54,6 +54,18 @@
 - Panamera: [Porsche Panamera side.jpg](https://commons.wikimedia.org/wiki/File:Porsche_Panamera_side.jpg) — michael neukirchen, CC BY 2.0
 - Lupo: [2001 Volkswagen Lupo S - 1390cc 1.4 16V (75PS) Petrol - Taffeta Green - 30-04-2024, Side.jpg](https://commons.wikimedia.org/wiki/File:2001_Volkswagen_Lupo_S_-_1390cc_1.4_16V_%2875PS%29_Petrol_-_Taffeta_Green_-_30-04-2024%2C_Side.jpg) — DieselFordMondeo, CC BY-SA 4.0
 - Fabia III: [2018 Skoda Fabia facelift Side.jpg](https://commons.wikimedia.org/wiki/File:2018_Skoda_Fabia_facelift_Side.jpg) — Vauxford, CC BY-SA 4.0
+- Golf I: [Volkswagen Golf I in profile almost.jpg](https://commons.wikimedia.org/wiki/File:Volkswagen_Golf_I_in_profile_almost.jpg) — Charles01, CC BY-SA 3.0
+- Corrado: [Volkswagen Corrado (9040533063).jpg](https://commons.wikimedia.org/wiki/File:Volkswagen_Corrado_%289040533063%29.jpg) — nakhon100, CC BY 2.0
+- Touran: [Volkswagen Touran facelift II (side).JPG](https://commons.wikimedia.org/wiki/File:Volkswagen_Touran_facelift_II_%28side%29.JPG) — Miloslav Rejha, CC BY-SA 3.0
+- Passat CC: [VW Passat CC 2.0 TDI DSG Reflexsilber Seite.JPG](https://commons.wikimedia.org/wiki/File:VW_Passat_CC_2.0_TDI_DSG_Reflexsilber_Seite.JPG) — Thomas doerfer, CC BY 3.0
+- Arteon: [Volkswagen Arteon R-Line 4MOTION Advance (ABA-3HDJHF) right.jpg](https://commons.wikimedia.org/wiki/File:Volkswagen_Arteon_R-Line_4MOTION_Advance_%28ABA-3HDJHF%29_right.jpg) — Tokumeigakarinoaoshima, CC BY-SA 4.0
+- Phaeton: [Volkswagen Phaeton (8544329031).jpg](https://commons.wikimedia.org/wiki/File:Volkswagen_Phaeton_%288544329031%29.jpg) — nakhon100, CC BY 2.0
+- TT 8N: [Audi TT (10143735745).jpg](https://commons.wikimedia.org/wiki/File:Audi_TT_%2810143735745%29.jpg) — Antti, CC BY 2.0
+- A5 8T: [Audi A5 Coupé S line 2.0 TDI Teakbraun Seite.JPG](https://commons.wikimedia.org/wiki/File:Audi_A5_Coup%C3%A9_S_line_2.0_TDI_Teakbraun_Seite.JPG) — Thomas doerfer, CC BY 3.0
+- A8 D2: [Silver Audi A8 D2 side.jpg](https://commons.wikimedia.org/wiki/File:Silver_Audi_A8_D2_side.jpg) — nakhon100, CC BY 2.0
+- Q5 FY: [2018 Audi Q5 S Line Tdi Quattro S-A 2.0 Side.jpg](https://commons.wikimedia.org/wiki/File:2018_Audi_Q5_S_Line_Tdi_Quattro_S-A_2.0_Side.jpg) — Vauxford, CC BY-SA 4.0
+- R8: [Audi R8 42 Seite.JPG](https://commons.wikimedia.org/wiki/File:Audi_R8_42_Seite.JPG) — KarleHorn, CC BY-SA 4.0
+- Continental GT: [2019 Bentley Continental GT Coupe 6.0 Side.jpg](https://commons.wikimedia.org/wiki/File:2019_Bentley_Continental_GT_Coupe_6.0_Side.jpg) — Vauxford, CC BY-SA 4.0
 - Диск BBS: [BBS 1999 TypRX2.jpg](https://commons.wikimedia.org/wiki/File:BBS_1999_TypRX2.jpg) — Vito Ianniello, CC BY-SA 2.0
 - Диск OZ Racing: [2009 12 03 Essen 144708 (4162685353).jpg](https://commons.wikimedia.org/wiki/File:2009_12_03_Essen_144708_%284162685353%29.jpg) — Norbert Schnitzler, CC BY-SA 2.0
 - Диск у стилі Rotiform: [CalDub18.jpg](https://commons.wikimedia.org/wiki/File:CalDub18.jpg) — JamesGrayWheelwright, CC BY 3.0
